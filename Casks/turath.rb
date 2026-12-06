@@ -19,6 +19,4 @@ cask "turath" do
   app "تراث.app"
 
   uninstall quit: "com.nuqayah.turath.desktop"
-
-  zap :not_required
 end
