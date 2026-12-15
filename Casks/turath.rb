@@ -1,6 +1,6 @@
 cask "turath" do
-  version "9.0.125"
-  sha256 "901303a59d129652d027110e35f2f948a095805e1fa2bf3c82592b33b348c0d5"
+  version "9.0.127"
+  sha256 "2fa6ab2486826d8b12c077cbae229b6d23dd8e0b514dfa67b4753eb1b2e635f5"
 
   url "https://app.turath.io/desktop-updates/turath-#{version}-universal.dmg"
   name "Turath"
